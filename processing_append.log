@@ -1,0 +1,291 @@
+[2026-01-15T12:06:48Z] Starting batch processing (append mode)
+[2026-01-15T12:06:48Z] Processed batch 1 | cumulative rows 10000
+[2026-01-15T12:06:48Z] Processed batch 2 | cumulative rows 20000
+[2026-01-15T12:06:49Z] Processed batch 3 | cumulative rows 30000
+[2026-01-15T12:06:49Z] Processed batch 4 | cumulative rows 40000
+[2026-01-15T12:06:49Z] Processed batch 5 | cumulative rows 50000
+[2026-01-15T12:06:49Z] Processed batch 6 | cumulative rows 60000
+[2026-01-15T12:06:50Z] Processed batch 7 | cumulative rows 70000
+[2026-01-15T12:06:50Z] Processed batch 8 | cumulative rows 80000
+[2026-01-15T12:06:50Z] Processed batch 9 | cumulative rows 90000
+[2026-01-15T12:06:50Z] Processed batch 10 | cumulative rows 100000
+[2026-01-15T12:06:50Z] Processed batch 11 | cumulative rows 110000
+[2026-01-15T12:06:51Z] Processed batch 12 | cumulative rows 120000
+[2026-01-15T12:06:51Z] Processed batch 13 | cumulative rows 130000
+[2026-01-15T12:06:51Z] Processed batch 14 | cumulative rows 140000
+[2026-01-15T12:06:51Z] Processed batch 15 | cumulative rows 150000
+[2026-01-15T12:06:51Z] Processed batch 16 | cumulative rows 160000
+[2026-01-15T12:06:52Z] Processed batch 17 | cumulative rows 170000
+[2026-01-15T12:06:52Z] Processed batch 18 | cumulative rows 180000
+[2026-01-15T12:06:52Z] Processed batch 19 | cumulative rows 190000
+[2026-01-15T12:06:52Z] Processed batch 20 | cumulative rows 200000
+[2026-01-15T12:06:52Z] Processed batch 21 | cumulative rows 210000
+[2026-01-15T12:06:53Z] Processed batch 22 | cumulative rows 220000
+[2026-01-15T12:06:53Z] Processed batch 23 | cumulative rows 230000
+[2026-01-15T12:06:53Z] Processed batch 24 | cumulative rows 240000
+[2026-01-15T12:06:53Z] Processed batch 25 | cumulative rows 250000
+[2026-01-15T12:06:53Z] Processed batch 26 | cumulative rows 260000
+[2026-01-15T12:06:54Z] Processed batch 27 | cumulative rows 270000
+[2026-01-15T12:06:54Z] Processed batch 28 | cumulative rows 280000
+[2026-01-15T12:06:54Z] Processed batch 29 | cumulative rows 290000
+[2026-01-15T12:06:54Z] Processed batch 30 | cumulative rows 300000
+[2026-01-15T12:06:55Z] Processed batch 31 | cumulative rows 310000
+[2026-01-15T12:06:55Z] Processed batch 32 | cumulative rows 320000
+[2026-01-15T12:06:55Z] Processed batch 33 | cumulative rows 330000
+[2026-01-15T12:06:55Z] Processed batch 34 | cumulative rows 340000
+[2026-01-15T12:06:55Z] Processed batch 35 | cumulative rows 350000
+[2026-01-15T12:06:56Z] Processed batch 36 | cumulative rows 360000
+[2026-01-15T12:06:56Z] Processed batch 37 | cumulative rows 370000
+[2026-01-15T12:06:56Z] Processed batch 38 | cumulative rows 380000
+[2026-01-15T12:06:56Z] Processed batch 39 | cumulative rows 390000
+[2026-01-15T12:06:56Z] Processed batch 40 | cumulative rows 400000
+[2026-01-15T12:06:57Z] Processed batch 41 | cumulative rows 410000
+[2026-01-15T12:06:57Z] Processed batch 42 | cumulative rows 420000
+[2026-01-15T12:06:57Z] Processed batch 43 | cumulative rows 430000
+[2026-01-15T12:06:57Z] Processed batch 44 | cumulative rows 440000
+[2026-01-15T12:06:58Z] Processed batch 45 | cumulative rows 450000
+[2026-01-15T12:06:58Z] Processed batch 46 | cumulative rows 460000
+[2026-01-15T12:06:58Z] Processed batch 47 | cumulative rows 470000
+[2026-01-15T12:06:58Z] Processed batch 48 | cumulative rows 480000
+[2026-01-15T12:06:58Z] Processed batch 49 | cumulative rows 490000
+[2026-01-15T12:06:59Z] Processed batch 50 | cumulative rows 500000
+[2026-01-15T12:06:59Z] Processed batch 51 | cumulative rows 510000
+[2026-01-15T12:06:59Z] Processed batch 52 | cumulative rows 520000
+[2026-01-15T12:06:59Z] Processed batch 53 | cumulative rows 530000
+[2026-01-15T12:07:00Z] Processed batch 54 | cumulative rows 540000
+[2026-01-15T12:07:00Z] Processed batch 55 | cumulative rows 541909
+[2026-01-15T12:07:00Z] Done Processing DFS | ACCESSIBLE_DF shape (541909, 15) | CLEAN shape (526054, 15) | duplicates 10147 | elapsed 12.33s
+[2026-01-15T12:07:01Z] Appending models to SQLite (invoice de-dup on revenue_trends)
+[2026-01-15T12:07:01Z] Writing merged table revenue_trends rows 526051 (new 526054)
+[2026-01-15T12:07:01Z] Appended revenue_trends rows: 526054 (skipped 0)
+[2026-01-15T12:07:01Z] Writing merged table sales_per_country rows 19681 (new 19681)
+[2026-01-15T12:07:01Z] Writing merged table sales_per_stock_code rows 3941 (new 3941)
+[2026-01-15T12:07:01Z] Writing merged table average_revenue_per_customer rows 4340 (new 4340)
+[2026-01-15T12:07:01Z] Writing merged table inventory_decisions rows 4315 (new 4315)
+[2026-01-15T12:07:01Z] Writing merged table price_margin_decisions rows 3941 (new 3941)
+[2026-01-15T12:07:01Z] Writing merged table operations rows 20728 (new 20728)
+[2026-01-15T12:07:02Z] Writing merged table time_based_planning rows 520757 (new 526054)
+[2026-01-15T12:07:02Z] Writing merged table risk_management rows 270346 (new 270346)
+[2026-01-15T12:07:03Z] Finished append write
+[2026-01-15T12:08:06Z] Starting batch processing (append mode)
+[2026-01-15T12:08:06Z] Processed batch 1 | cumulative rows 5000
+[2026-01-15T12:08:06Z] Done Processing DFS | ACCESSIBLE_DF shape (5000, 15) | CLEAN shape (4849, 15) | duplicates 153 | elapsed 0.30s
+[2026-01-15T12:08:06Z] Appending models to SQLite (invoice de-dup on revenue_trends)
+[2026-01-15T12:08:07Z] Writing merged table revenue_trends rows 526051 (new 0)
+[2026-01-15T12:08:07Z] Appended revenue_trends rows: 0 (skipped 4849)
+[2026-01-15T12:08:07Z] Writing merged table sales_per_country rows 21394 (new 1718)
+[2026-01-15T12:08:07Z] Writing merged table sales_per_stock_code rows 5523 (new 1587)
+[2026-01-15T12:08:07Z] Writing merged table average_revenue_per_customer rows 4520 (new 180)
+[2026-01-15T12:08:07Z] Writing merged table inventory_decisions rows 5900 (new 1585)
+[2026-01-15T12:08:07Z] Writing merged table price_margin_decisions rows 5523 (new 1587)
+[2026-01-15T12:08:08Z] Writing merged table operations rows 20997 (new 269)
+[2026-01-15T12:08:08Z] Writing merged table time_based_planning rows 525535 (new 4849)
+[2026-01-15T12:08:09Z] Writing merged table risk_management rows 274486 (new 4145)
+[2026-01-15T12:08:09Z] Finished append write
+[2026-01-15T14:07:47Z] Starting batch processing (append mode)
+[2026-01-15T14:07:48Z] Processed batch 1 | cumulative rows 10000
+[2026-01-15T14:07:48Z] Processed batch 2 | cumulative rows 20000
+[2026-01-15T14:07:48Z] Processed batch 3 | cumulative rows 30000
+[2026-01-15T14:07:48Z] Processed batch 4 | cumulative rows 40000
+[2026-01-15T14:07:48Z] Processed batch 5 | cumulative rows 50000
+[2026-01-15T14:07:49Z] Processed batch 6 | cumulative rows 60000
+[2026-01-15T14:07:49Z] Processed batch 7 | cumulative rows 70000
+[2026-01-15T14:07:49Z] Processed batch 8 | cumulative rows 80000
+[2026-01-15T14:07:49Z] Processed batch 9 | cumulative rows 90000
+[2026-01-15T14:07:49Z] Processed batch 10 | cumulative rows 100000
+[2026-01-15T14:07:50Z] Processed batch 11 | cumulative rows 110000
+[2026-01-15T14:07:50Z] Processed batch 12 | cumulative rows 120000
+[2026-01-15T14:07:50Z] Processed batch 13 | cumulative rows 130000
+[2026-01-15T14:07:50Z] Processed batch 14 | cumulative rows 140000
+[2026-01-15T14:07:50Z] Processed batch 15 | cumulative rows 150000
+[2026-01-15T14:07:51Z] Processed batch 16 | cumulative rows 160000
+[2026-01-15T14:07:51Z] Processed batch 17 | cumulative rows 170000
+[2026-01-15T14:07:51Z] Processed batch 18 | cumulative rows 180000
+[2026-01-15T14:07:51Z] Processed batch 19 | cumulative rows 190000
+[2026-01-15T14:07:52Z] Processed batch 20 | cumulative rows 200000
+[2026-01-15T14:07:52Z] Processed batch 21 | cumulative rows 210000
+[2026-01-15T14:07:52Z] Processed batch 22 | cumulative rows 220000
+[2026-01-15T14:07:52Z] Processed batch 23 | cumulative rows 230000
+[2026-01-15T14:07:52Z] Processed batch 24 | cumulative rows 240000
+[2026-01-15T14:07:53Z] Processed batch 25 | cumulative rows 250000
+[2026-01-15T14:07:53Z] Processed batch 26 | cumulative rows 260000
+[2026-01-15T14:07:53Z] Processed batch 27 | cumulative rows 270000
+[2026-01-15T14:07:53Z] Processed batch 28 | cumulative rows 280000
+[2026-01-15T14:07:54Z] Processed batch 29 | cumulative rows 290000
+[2026-01-15T14:07:54Z] Processed batch 30 | cumulative rows 300000
+[2026-01-15T14:07:54Z] Processed batch 31 | cumulative rows 310000
+[2026-01-15T14:07:54Z] Processed batch 32 | cumulative rows 320000
+[2026-01-15T14:07:54Z] Processed batch 33 | cumulative rows 330000
+[2026-01-15T14:07:55Z] Processed batch 34 | cumulative rows 340000
+[2026-01-15T14:07:55Z] Processed batch 35 | cumulative rows 350000
+[2026-01-15T14:07:55Z] Processed batch 36 | cumulative rows 360000
+[2026-01-15T14:07:55Z] Processed batch 37 | cumulative rows 370000
+[2026-01-15T14:07:55Z] Processed batch 38 | cumulative rows 380000
+[2026-01-15T14:07:56Z] Processed batch 39 | cumulative rows 390000
+[2026-01-15T14:07:56Z] Processed batch 40 | cumulative rows 400000
+[2026-01-15T14:07:56Z] Processed batch 41 | cumulative rows 410000
+[2026-01-15T14:07:56Z] Processed batch 42 | cumulative rows 420000
+[2026-01-15T14:07:57Z] Processed batch 43 | cumulative rows 430000
+[2026-01-15T14:07:57Z] Processed batch 44 | cumulative rows 440000
+[2026-01-15T14:07:57Z] Processed batch 45 | cumulative rows 450000
+[2026-01-15T14:07:57Z] Processed batch 46 | cumulative rows 460000
+[2026-01-15T14:07:57Z] Processed batch 47 | cumulative rows 470000
+[2026-01-15T14:07:58Z] Processed batch 48 | cumulative rows 480000
+[2026-01-15T14:07:58Z] Processed batch 49 | cumulative rows 490000
+[2026-01-15T14:07:58Z] Processed batch 50 | cumulative rows 500000
+[2026-01-15T14:07:58Z] Processed batch 51 | cumulative rows 510000
+[2026-01-15T14:07:58Z] Processed batch 52 | cumulative rows 520000
+[2026-01-15T14:07:59Z] Processed batch 53 | cumulative rows 530000
+[2026-01-15T14:07:59Z] Processed batch 54 | cumulative rows 540000
+[2026-01-15T14:07:59Z] Processed batch 55 | cumulative rows 541909
+[2026-01-15T14:08:00Z] Done Processing DFS | ACCESSIBLE_DF shape (541909, 15) | CLEAN shape (526054, 15) | duplicates 10147 | elapsed 12.63s
+[2026-01-15T14:08:00Z] Appending models to SQLite (invoice de-dup on revenue_trends)
+[2026-01-15T14:08:01Z] Writing merged table revenue_trends rows 526051 (new 0)
+[2026-01-15T14:08:02Z] Appended revenue_trends rows: 0 (skipped 526054)
+[2026-01-15T14:08:02Z] Writing merged table sales_per_country rows 21394 (new 19681)
+[2026-01-15T14:08:02Z] Writing merged table sales_per_stock_code rows 5523 (new 3941)
+[2026-01-15T14:08:02Z] Writing merged table average_revenue_per_customer rows 4520 (new 4340)
+[2026-01-15T14:08:02Z] Writing merged table inventory_decisions rows 5900 (new 4315)
+[2026-01-15T14:08:02Z] Writing merged table price_margin_decisions rows 5523 (new 3941)
+[2026-01-15T14:08:02Z] Writing merged table operations rows 41456 (new 20728)
+[2026-01-15T14:08:04Z] Writing merged table time_based_planning rows 1046282 (new 526054)
+[2026-01-15T14:08:06Z] Writing merged table risk_management rows 274486 (new 270346)
+[2026-01-15T14:08:06Z] Finished append write
+[2026-01-15T14:11:18Z] Starting batch processing (append mode)
+[2026-01-15T14:11:18Z] Processed batch 1 | cumulative rows 10000
+[2026-01-15T14:11:18Z] Processed batch 2 | cumulative rows 20000
+[2026-01-15T14:11:18Z] Processed batch 3 | cumulative rows 30000
+[2026-01-15T14:11:19Z] Processed batch 4 | cumulative rows 40000
+[2026-01-15T14:11:19Z] Processed batch 5 | cumulative rows 50000
+[2026-01-15T14:11:19Z] Processed batch 6 | cumulative rows 60000
+[2026-01-15T14:11:19Z] Processed batch 7 | cumulative rows 70000
+[2026-01-15T14:11:19Z] Processed batch 8 | cumulative rows 80000
+[2026-01-15T14:11:20Z] Processed batch 9 | cumulative rows 90000
+[2026-01-15T14:11:20Z] Processed batch 10 | cumulative rows 100000
+[2026-01-15T14:11:20Z] Processed batch 11 | cumulative rows 110000
+[2026-01-15T14:11:20Z] Processed batch 12 | cumulative rows 120000
+[2026-01-15T14:11:20Z] Processed batch 13 | cumulative rows 130000
+[2026-01-15T14:11:21Z] Processed batch 14 | cumulative rows 140000
+[2026-01-15T14:11:21Z] Processed batch 15 | cumulative rows 150000
+[2026-01-15T14:11:21Z] Processed batch 16 | cumulative rows 160000
+[2026-01-15T14:11:21Z] Processed batch 17 | cumulative rows 170000
+[2026-01-15T14:11:21Z] Processed batch 18 | cumulative rows 180000
+[2026-01-15T14:11:22Z] Processed batch 19 | cumulative rows 190000
+[2026-01-15T14:11:22Z] Processed batch 20 | cumulative rows 200000
+[2026-01-15T14:11:22Z] Processed batch 21 | cumulative rows 210000
+[2026-01-15T14:11:22Z] Processed batch 22 | cumulative rows 220000
+[2026-01-15T14:11:23Z] Processed batch 23 | cumulative rows 230000
+[2026-01-15T14:11:23Z] Processed batch 24 | cumulative rows 240000
+[2026-01-15T14:11:23Z] Processed batch 25 | cumulative rows 250000
+[2026-01-15T14:11:23Z] Processed batch 26 | cumulative rows 260000
+[2026-01-15T14:11:23Z] Processed batch 27 | cumulative rows 270000
+[2026-01-15T14:11:24Z] Processed batch 28 | cumulative rows 280000
+[2026-01-15T14:11:24Z] Processed batch 29 | cumulative rows 290000
+[2026-01-15T14:11:24Z] Processed batch 30 | cumulative rows 300000
+[2026-01-15T14:11:24Z] Processed batch 31 | cumulative rows 310000
+[2026-01-15T14:11:25Z] Processed batch 32 | cumulative rows 320000
+[2026-01-15T14:11:25Z] Processed batch 33 | cumulative rows 330000
+[2026-01-15T14:11:25Z] Processed batch 34 | cumulative rows 340000
+[2026-01-15T14:11:25Z] Processed batch 35 | cumulative rows 350000
+[2026-01-15T14:11:25Z] Processed batch 36 | cumulative rows 360000
+[2026-01-15T14:11:26Z] Processed batch 37 | cumulative rows 370000
+[2026-01-15T14:11:26Z] Processed batch 38 | cumulative rows 380000
+[2026-01-15T14:11:26Z] Processed batch 39 | cumulative rows 390000
+[2026-01-15T14:11:26Z] Processed batch 40 | cumulative rows 400000
+[2026-01-15T14:11:26Z] Processed batch 41 | cumulative rows 410000
+[2026-01-15T14:11:27Z] Processed batch 42 | cumulative rows 420000
+[2026-01-15T14:11:27Z] Processed batch 43 | cumulative rows 430000
+[2026-01-15T14:11:27Z] Processed batch 44 | cumulative rows 440000
+[2026-01-15T14:11:27Z] Processed batch 45 | cumulative rows 450000
+[2026-01-15T14:11:28Z] Processed batch 46 | cumulative rows 460000
+[2026-01-15T14:11:28Z] Processed batch 47 | cumulative rows 470000
+[2026-01-15T14:11:28Z] Processed batch 48 | cumulative rows 480000
+[2026-01-15T14:11:28Z] Processed batch 49 | cumulative rows 490000
+[2026-01-15T14:11:28Z] Processed batch 50 | cumulative rows 500000
+[2026-01-15T14:11:29Z] Processed batch 51 | cumulative rows 510000
+[2026-01-15T14:11:29Z] Processed batch 52 | cumulative rows 520000
+[2026-01-15T14:11:29Z] Processed batch 53 | cumulative rows 530000
+[2026-01-15T14:11:29Z] Processed batch 54 | cumulative rows 540000
+[2026-01-15T14:11:29Z] Processed batch 55 | cumulative rows 541909
+[2026-01-15T14:11:30Z] Done Processing DFS | ACCESSIBLE_DF shape (541909, 15) | CLEAN shape (526054, 15) | duplicates 10147 | elapsed 12.31s
+[2026-01-15T14:11:30Z] Appending models to SQLite (invoice de-dup on revenue_trends)
+[2026-01-15T14:11:31Z] Writing merged table revenue_trends rows 526051 (new 0)
+[2026-01-15T14:11:32Z] Appended revenue_trends rows: 0 (skipped 526054)
+[2026-01-15T14:11:32Z] Writing merged table sales_per_country rows 21394 (new 19681)
+[2026-01-15T14:11:32Z] Writing merged table sales_per_stock_code rows 5523 (new 3941)
+[2026-01-15T14:11:32Z] Writing merged table average_revenue_per_customer rows 4520 (new 4340)
+[2026-01-15T14:11:32Z] Writing merged table inventory_decisions rows 5900 (new 4315)
+[2026-01-15T14:11:32Z] Writing merged table price_margin_decisions rows 5523 (new 3941)
+[2026-01-15T14:11:32Z] Writing merged table operations rows 41456 (new 20728)
+[2026-01-15T14:11:35Z] Writing merged table time_based_planning rows 1046282 (new 526054)
+[2026-01-15T14:11:36Z] Writing merged table risk_management rows 274486 (new 270346)
+[2026-01-15T14:11:36Z] Finished append write
+[2026-01-15T14:28:15Z] Starting batch processing (append mode)
+[2026-01-15T14:28:15Z] Processed batch 1 | cumulative rows 10000
+[2026-01-15T14:28:15Z] Processed batch 2 | cumulative rows 20000
+[2026-01-15T14:28:15Z] Processed batch 3 | cumulative rows 30000
+[2026-01-15T14:28:15Z] Processed batch 4 | cumulative rows 40000
+[2026-01-15T14:28:16Z] Processed batch 5 | cumulative rows 50000
+[2026-01-15T14:28:16Z] Processed batch 6 | cumulative rows 60000
+[2026-01-15T14:28:16Z] Processed batch 7 | cumulative rows 70000
+[2026-01-15T14:28:16Z] Processed batch 8 | cumulative rows 80000
+[2026-01-15T14:28:16Z] Processed batch 9 | cumulative rows 90000
+[2026-01-15T14:28:16Z] Processed batch 10 | cumulative rows 100000
+[2026-01-15T14:28:16Z] Processed batch 11 | cumulative rows 110000
+[2026-01-15T14:28:17Z] Processed batch 12 | cumulative rows 120000
+[2026-01-15T14:28:17Z] Processed batch 13 | cumulative rows 130000
+[2026-01-15T14:28:17Z] Processed batch 14 | cumulative rows 140000
+[2026-01-15T14:28:17Z] Processed batch 15 | cumulative rows 150000
+[2026-01-15T14:28:17Z] Processed batch 16 | cumulative rows 160000
+[2026-01-15T14:28:17Z] Processed batch 17 | cumulative rows 170000
+[2026-01-15T14:28:18Z] Processed batch 18 | cumulative rows 180000
+[2026-01-15T14:28:18Z] Processed batch 19 | cumulative rows 190000
+[2026-01-15T14:28:18Z] Processed batch 20 | cumulative rows 200000
+[2026-01-15T14:28:18Z] Processed batch 21 | cumulative rows 210000
+[2026-01-15T14:28:18Z] Processed batch 22 | cumulative rows 220000
+[2026-01-15T14:28:18Z] Processed batch 23 | cumulative rows 230000
+[2026-01-15T14:28:19Z] Processed batch 24 | cumulative rows 240000
+[2026-01-15T14:28:19Z] Processed batch 25 | cumulative rows 250000
+[2026-01-15T14:28:19Z] Processed batch 26 | cumulative rows 260000
+[2026-01-15T14:28:19Z] Processed batch 27 | cumulative rows 270000
+[2026-01-15T14:28:19Z] Processed batch 28 | cumulative rows 280000
+[2026-01-15T14:28:19Z] Processed batch 29 | cumulative rows 290000
+[2026-01-15T14:28:20Z] Processed batch 30 | cumulative rows 300000
+[2026-01-15T14:28:20Z] Processed batch 31 | cumulative rows 310000
+[2026-01-15T14:28:20Z] Processed batch 32 | cumulative rows 320000
+[2026-01-15T14:28:20Z] Processed batch 33 | cumulative rows 330000
+[2026-01-15T14:28:20Z] Processed batch 34 | cumulative rows 340000
+[2026-01-15T14:28:20Z] Processed batch 35 | cumulative rows 350000
+[2026-01-15T14:28:20Z] Processed batch 36 | cumulative rows 360000
+[2026-01-15T14:28:21Z] Processed batch 37 | cumulative rows 370000
+[2026-01-15T14:28:21Z] Processed batch 38 | cumulative rows 380000
+[2026-01-15T14:28:21Z] Processed batch 39 | cumulative rows 390000
+[2026-01-15T14:28:21Z] Processed batch 40 | cumulative rows 400000
+[2026-01-15T14:28:21Z] Processed batch 41 | cumulative rows 410000
+[2026-01-15T14:28:21Z] Processed batch 42 | cumulative rows 420000
+[2026-01-15T14:28:22Z] Processed batch 43 | cumulative rows 430000
+[2026-01-15T14:28:22Z] Processed batch 44 | cumulative rows 440000
+[2026-01-15T14:28:22Z] Processed batch 45 | cumulative rows 450000
+[2026-01-15T14:28:22Z] Processed batch 46 | cumulative rows 460000
+[2026-01-15T14:28:22Z] Processed batch 47 | cumulative rows 470000
+[2026-01-15T14:28:22Z] Processed batch 48 | cumulative rows 480000
+[2026-01-15T14:28:23Z] Processed batch 49 | cumulative rows 490000
+[2026-01-15T14:28:23Z] Processed batch 50 | cumulative rows 500000
+[2026-01-15T14:28:23Z] Processed batch 51 | cumulative rows 510000
+[2026-01-15T14:28:23Z] Processed batch 52 | cumulative rows 520000
+[2026-01-15T14:28:23Z] Processed batch 53 | cumulative rows 530000
+[2026-01-15T14:28:23Z] Processed batch 54 | cumulative rows 540000
+[2026-01-15T14:28:23Z] Processed batch 55 | cumulative rows 541909
+[2026-01-15T14:28:24Z] Done Processing DFS | ACCESSIBLE_DF shape (541909, 15) | CLEAN shape (526054, 15) | duplicates 10147 | elapsed 9.42s
+[2026-01-15T14:28:25Z] Appending models to SQLite (invoice de-dup on revenue_trends)
+[2026-01-15T14:28:26Z] Writing merged table revenue_trends rows 526051 (new 0)
+[2026-01-15T14:28:26Z] Appended revenue_trends rows: 0 (skipped 526054)
+[2026-01-15T14:28:26Z] Writing merged table sales_per_country rows 21394 (new 19681)
+[2026-01-15T14:28:26Z] Writing merged table sales_per_stock_code rows 5523 (new 3941)
+[2026-01-15T14:28:26Z] Writing merged table average_revenue_per_customer rows 4520 (new 4340)
+[2026-01-15T14:28:26Z] Writing merged table inventory_decisions rows 5900 (new 4315)
+[2026-01-15T14:28:26Z] Writing merged table price_margin_decisions rows 5523 (new 3941)
+[2026-01-15T14:28:26Z] Writing merged table operations rows 41456 (new 20728)
+[2026-01-15T14:28:29Z] Writing merged table time_based_planning rows 1046282 (new 526054)
+[2026-01-15T14:28:31Z] Writing merged table risk_management rows 274486 (new 270346)
+[2026-01-15T14:28:31Z] Finished append write
